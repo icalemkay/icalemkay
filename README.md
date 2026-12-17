@@ -38,5 +38,6 @@ I build Data & AI products that actually ship: RAG pipelines, voice agents, mult
 
 ---
 
-📫 **Let's build something** — [mohash10098@gmail.com
-](mailto:mohash10098@gmail.com)
+📫 **Let's build something** — [calem.kay007@gmail.com
+](mailto:calem.kay007@gmail.com
+)
